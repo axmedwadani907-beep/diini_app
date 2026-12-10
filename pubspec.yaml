@@ -1,0 +1,35 @@
+name: jabra_islamic_app
+description: JABRA Islamic App - Quran, Adan (Prayer Times), Adkaar Sabax & Masaa, Tasbiix, Dua, Hijri Calendar, 90-Day Challenge, and Notifications.
+publish_to: 'none'
+version: 2.1.0+1
+
+environment:
+  sdk: '>=3.6.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.2
+  http: ^1.2.2
+  adhan: ^2.0.0+1
+  flutter_local_notifications: ^17.2.3
+  timezone: ^0.9.4
+  just_audio: ^0.10.6
+  path_provider: ^2.1.5
+  true_compass: ^0.0.2
+  share_plus: ^12.0.1
+  hijri: ^3.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/mushaf_page_metadata.json
+    - assets/licenses/Quran-Images-MIT.txt
+    - assets/licenses/MUSHAF_IMAGES_NOTICE.md
